@@ -1,0 +1,414 @@
+.button-style{
+    background-color : green ; /*Couleur de fond*/
+    border : none ; /*Pas de bordure*/
+    color : white ; /*Couleur du texte*/
+    padding : 15px ; /*Espacement interne*/
+    text-align : center ; /*Alignement du texte*/
+    text-decoration : none ; /*Pas de soulignement*/
+    font-size : 18px ; /* Taille de police */
+    margin : 4px ; /* Espacement externe */
+    cursor : pointer ; /*Forme du curseur*/
+    font-weight : bold ; /*Appliquer le style gras*/
+    display : inline-block ; /* Type d'affichage */
+    width: 192px;
+}
+
+.button-container{
+    margin: auto;
+    width: 70%;
+
+}
+
+.containerleftright{
+    display: flex ;
+    justify-content: space-between ;
+    width: 70% ;
+    margin: auto ;  /* Centrer le contenu horizontal*/
+}
+
+.left, .right{
+    width: 60% ;
+    padding: 5px ;
+}
+
+.Main{
+display: flex;
+    flex: 1;    /* Nombre de section après la première section*/
+    width: 70%; /* Ajoute des marges de 30% de chaque côté*/
+    margin: auto;
+}
+
+.content{
+    width: 80%;
+    padding: 20px;
+}
+
+    .sectionsleft{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sectionleft{
+    background-color: #f0f0f0;
+    width: 230px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.button-stylealone{
+    background-color : green ; /*Couleur de fond*/
+    border : none ; /*Pas de bordure*/
+    color : white ; /*Couleur du texte*/
+    padding : 15px ; /*Espacement interne*/
+    text-align : center ; /*Alignement du texte*/
+    text-decoration : none ; /*Pas de soulignement*/
+    font-size : 18px ; /* Taille de police */
+    cursor : pointer ; /*Forme du curseur*/
+    font-weight : bold ; /*Appliquer le style gras*/
+    width: 210px;
+}
+
+body, html{
+    height: 100%;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+}
+
+p, h3{
+    color: dimgray;
+    font-size: 18px;
+}
+
+a{
+    color: green;
+    font-size: 18px;
+}
+
+span{
+    color: dimgray;
+}
+
+.Cérémonie{
+width: 70%;
+margin: auto; /* Centre le contenu horizontalement*/
+}
+
+.button-ceremony{
+background-color: green;/* Couleur de fond du boutton*/
+color: white;/*Couleur du texte*/
+border: 5px solid black;/*Bordure dorée*/
+padding: 15px 40px;/* Espacement intérieur*/
+text-align: center;/*Alignement du texte*/
+font-size: 18px;/*Taille de la police*/
+font-weight: bold;/* Poids de la police*/
+margin: 10px 60px;/*Marges*/
+border-radius: 10px;/* 10: coins arrondis*/
+box-shadow: 0 10px 15px green;/* 0:effet, Ombre*/
+font-family: 'Times New Roman';/* Typographie*/
+}
+
+.sectioncenter{
+    background-color: #93dfff;
+    width: 80%;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+}
+
+
+.container_informations{
+width: 80%;
+margin: 2px auto; /*Centre le contenu*/
+padding: 30px;
+}
+
+.texteH1{
+    color: black;
+    text-align: left;
+}
+
+.tableau, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+h2{
+    color: gray;
+    font-size: 20px;
+}
+
+#textestagesfise{
+    color: black;
+    font-size: 18px;
+}
+
+/*Styles spcifiques pour le troisième tableau*/
+
+.tableau_3{
+    text-align: center;
+    font-size: 12px;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+.tableau_3 tr:nth-child(even){
+    background-color: rgba(150,212, 212, 0.4);
+
+}
+.tableau_3 th:nth-child(even), .tableau_3 td:nth-child(even){
+    background-color: rgba(150,212, 212, 0.4);
+}
+
+
+/*Élément avec Id "myfooter"*/
+/* Le "#" est le pointeur de l'Id
+Le "." celui de la classe*/
+#myfooter{
+    background-color:lightblue;
+    color: black;
+    padding: 40px;
+    text-align: center;
+}
+/*Pied de page avec bouton*/
+#myfooterJS{
+    font-size: 36px;
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;/*Transformer le texte en majuscule et LOWERCASE pour minuscule*/
+    letter-spacing: 2px;
+}
+#myfooterJS:hover{/*Styles lorsque l'élément "myfooter"est survolé*/
+    color:green;
+}
+#button-myfooter, #button-myfooter_2{
+    display: block; /*Afficher tant que bloc pour occuper toute la largeur*/
+    margin: 50px auto;
+    cursor: pointer;
+    background-color: lightblue; /*Couleur de fond du bouton*/
+    color: black;/* Couleur du texte*/
+    border: 5px solid black; /*Bordure*/
+    padding: 15px 40px;/*Espacemnt intérieur*/
+    text-align: center; /*Alignement du texte*/
+    font-size: 22px;/*Taille de la police*/
+    font-weight: bold;/*Poids de la police*/
+    font-family: 'Times New Roman';/*Typographie*/
+}
+#button-myfooter:hover{
+    background-color:green;
+}
+
+#Iframe_ENSIBS{
+border: 2px solid #2c3e50;
+border-radius: 5px; /*Coins arrondis*/
+}
+#Iframe_ENSIBS_a{
+color: #1980b9; /* Couleur du texte des liens*/
+text-decoration: none; /* Supprime la décoration par défaut (soulignement)*/
+font-weight: bold; /*Texte en gras*/
+}
+
+#Iframe_ENSIBS_a:hover{
+text-decoration: underline; /*Soulignement du texte au survol*/
+}
+
+body.UBS-page {
+  background-color: #001f3f;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: Arial;
+}
+.top-UBS {
+  display: flex;
+  align-items: center;        
+  padding: 20px ;
+  background-color: white;  
+}
+.photo-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.photo-container {
+    width: 300px;
+    height: 220px;
+}
+.photo-container img {
+    width: 100%;
+    height: 100%;
+}
+.photo-container .titre {
+    background: black;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+}
+ 
+.description-section {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: navy;
+}
+ 
+#description-text {
+      color: navy;
+}
+
+.containerMedia {
+    width: 70%; 
+    margin: auto; 
+    align-items: center; 
+    text-align: center; 
+} 
+
+.video-container { 
+    display: flex;/*diviser la section */ 
+    align-items: center; 
+} 
+
+.video { 
+    flex: 1; /*ajouter une sous-section */ 
+    margin: 10px; 
+} 
+
+#button-média { 
+    display: inline-block; /*centrer*/ 
+    margin: 20px auto; 
+    border: black; 
+    cursor: pointer; 
+    background-color: lightblue; 
+    color: black; 
+    border: 5px solid black; 
+    border-radius: 6px; 
+    padding: 15px 40px; 
+    text-align: center; 
+    font-size: 22px; 
+    font-weight: bold; 
+    font-family: 'Times New Roman'; 
+}
+
+
+
+html,body{
+    height: 100%;
+    margin: 0; /*supprimer les marges*/
+    padding: 0;/*Supprimer les espacements*/
+}
+
+body{
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+header, footer{
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header{
+    font-size: 32px;
+}
+
+.footer_ensibs{
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+        
+.container{
+    flex: 1;
+    display: grid; 
+    width: 100%; 
+    margin: 0;       
+}
+
+nav, article{
+    padding: 20px;
+}
+        
+nav{
+    background-color: whitesmoke;
+    flex: 1;
+    font-size: 15px;
+}
+        
+article{
+    background-color: white;
+    font-size: 18px;
+}
+        
+nav ul{
+    list-style-type: none;/*Supprimer les puces ou numéros par défaut(ordonnée ou non)*/
+    padding: 0;
+}
+        
+nav ul li{
+    flex: 1;
+}
+        
+nav ul li a {
+    color: black;
+    font-size: 18px;
+    padding: 15px;
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;/*la largeur et la hauteur incluent les bordures et les espacements internes*/
+}
+        
+nav ul li a:hover{
+    background-color: #004d00;
+    color: white;
+}
+        
+.btn {
+    display: inline-block; /*élément en ligne*/
+    padding: 15px 25px;
+    margin: 5px 0;
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    background-color: #004d00;
+    border-radius: 5px;
+    text-decoration: none;/*enlever le soulignement du texte*/
+}
+        
+.btn:hover{
+    background-color: #003300;
+}
+
+@media (min-width: 600px){/*règle de média apploquée lorsque la largeur de l"écran est d'au moins 600 pixels*/
+            
+.container{
+    grid-template-columns: 20% 80%;/*deux colonnes*/
+    grid-template-rows: none;/*aucune ligne*/
+}
+            
+nav{
+    order: 1;/*Placé en premier dans l'ordre de la grille*/
+}
+            
+article{
+    order: 2;    
+}
+}
+
